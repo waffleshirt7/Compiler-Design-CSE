@@ -193,14 +193,3 @@ After completing this lab, students will be able to:
 
 ---
 
-## Author
-
-**Name:** ___________________
-
-**Roll No.:** ___________________
-
-**Course:** Compiler Design Lab
-
-**Lab No.:** 3
-
-**Title:** Token Counter for Identifiers, Keywords & Operators Using Flex
