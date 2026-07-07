@@ -265,12 +265,3 @@ The Arithmetic Expression Evaluator was successfully implemented using Flex and 
 
 ---
 
-## Author
-
-**Name:** ____________________
-
-**Roll No.:** ____________________
-
-**Course:** Compiler Design Laboratory
-
-**Experiment No.:** 4
